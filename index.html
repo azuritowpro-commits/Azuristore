@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AZURISTORE</title>
+
+<link rel="stylesheet" href="https://fonts.cdnfonts.com/css/minecraftia">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#111;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    background:#b30000;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 15px #ff0000;
+}
+
+header h1{
+    font-family:'Minecraftia', sans-serif;
+    font-size:3rem;
+    color:white;
+    text-shadow:
+        3px 3px 0 #700000,
+        6px 6px 0 #400000;
+}
+
+header p{
+    margin-top:15px;
+    color:#ddd;
+}
+
+.aviso{
+    background:#7a00cc;
+    color:white;
+    text-align:center;
+    padding:15px;
+    font-size:18px;
+    font-weight:bold;
+    box-shadow:0 0 15px #b366ff;
+    border-top:2px solid #b366ff;
+    border-bottom:2px solid #b366ff;
+    font-family:'Minecraftia', sans-serif;
+}
+
+.produtos{
+    max-width:1000px;
+    margin:40px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:#1a1a1a;
+    border:2px solid #b30000;
+    border-radius:15px;
+    padding:20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 20px red;
+}
+
+.card h2{
+    font-family:'Minecraftia', sans-serif;
+    color:#ff4d4d;
+    margin-bottom:15px;
+    font-size:1rem;
+}
+
+.preco{
+    background:#00aaff;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 0 10px #00aaff;
+}
+
+.preco:hover{
+    transform:scale(1.05);
+}
+
+.discord{
+    display:inline-block;
+    background:#b30000;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.discord:hover{
+    background:#ff0000;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:30px;
+    background:#1a1a1a;
+    border-top:2px solid #b30000;
+}
+
+footer h3{
+    font-family:'Minecraftia', sans-serif;
+    color:#ff4d4d;
+    margin-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AZURISTORE</h1>
+    <p>Spawners do CAOS!</p>
+</header>
+
+<div class="aviso">
+    💜 ENTRE EM CONTATO COMIGO NO DISCORD! 💜
+</div>
+
+<section class="produtos">
+
+    <div class="card">
+        <h2>Spawner de Zumbi</h2>
+        <button class="preco">30k</button>
+        <br><br>
+        <a class="discord">Discord: light131312</a>
+    </div>
+
+    <div class="card">
+        <h2>Spawner de Esqueleto</h2>
+        <button class="preco">45k</button>
+        <br><br>
+        <a class="discord">Discord: light131312</a>
+    </div>
+
+    <div class="card">
+        <h2>Spawner de Aranha das Cavernas</h2>
+        <button class="preco">50k</button>
+        <br><br>
+        <a class="discord">Discord: light131312</a>
+    </div>
+
+</section>
+
+<footer>
+    <h3>Contato</h3>
+    <p>Discord: light131312</p>
+</footer>
+
+</body>
+</html>
